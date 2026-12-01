@@ -280,6 +280,13 @@ const posts = (await loadPublishedPosts())
 
 // Routes with no page of their own (tags, authors, admin) get a neutral shell, not the homepage's tags.
 writeFileSync(path.join(distDir, "app.html"), stripPageSpecificTags(template), "utf8");
+// Article URLs with no prerendered page are not rewritten to the app shell, so Vercel answers them
+// with a real 404 status and this page; the app then shows its own "not found" screen.
+writeFileSync(
+  path.join(distDir, "404.html"),
+  stripPageSpecificTags(template).replace("</head>", '  <meta name="robots" content="noindex, follow" />\n  </head>'),
+  "utf8"
+);
 
 listingPage(
   { route: "/", title: "AI, Health & Fintech — Practical Guides for Everyone", description: "In-depth guides on AI, health tech, fintech, and personal finance. Source-linked, jargon-free articles for curious readers everywhere." },

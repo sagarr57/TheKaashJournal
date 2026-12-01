@@ -52,7 +52,7 @@
       "destination": "/robots.txt"
     },
     {
-      "source": "/((?!api/).*)",
+      "source": "/((?!api/|blog/).*)",
       "destination": "/app.html"
     }
   ],
