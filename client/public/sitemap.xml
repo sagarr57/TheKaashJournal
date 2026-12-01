@@ -81,19 +81,49 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.thekaashjournal.com/blog/budget-2026-household-money-changes</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/christmas-shopping-scams-ai-fake-shops-uk</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/morgan-stanley-openai-ai-assistant-case-study</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/bank-of-america-erica-ai-case-study</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/dbs-bank-ai-transformation-case-study</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/stripe-radar-ai-fraud-case-study</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/hsbc-ai-anti-money-laundering-case-study</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.thekaashjournal.com/blog/natwest-cora-ai-case-study</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/wise-nasdaq-listing-may-2026</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/new-payments-architecture-uk-guide-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -105,31 +135,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/fca-safeguarding-rules-emoney-firms-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/new-payments-architecture-uk-guide-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/nhs-10bn-ai-rollout-2026</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/bnpl-fca-regulation-july-2026</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/uk-household-debt-67802-average-2026</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/revolut-uk-banking-licence-march-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/wise-nasdaq-listing-may-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -141,19 +153,31 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/open-banking-17-million-uk-users-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/ivas-post-2022-high-july-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/microsoft-copilot-nhs-500000-staff-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/starling-bank-217m-profit-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/monzo-172m-profit-case-study-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/uk-household-debt-67802-average-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/uk-energy-debt-6bn-record-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/revolut-uk-banking-licence-march-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -165,13 +189,43 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/debt-relief-options-uk-winter-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/monzo-172m-profit-case-study-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/uk-energy-debt-6bn-record-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/microsoft-copilot-nhs-500000-staff-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/open-banking-17-million-uk-users-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/paymentology-175m-real-time-cards-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/fca-safeguarding-rules-emoney-firms-2026</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/uk-faster-payments-59-billion-transactions</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thekaashjournal.com/blog/debt-relief-options-uk-winter-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -201,12 +255,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/starling-bank-217m-profit-2026</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.thekaashjournal.com/blog/uk-fintech-investment-18bn-h1-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -219,19 +267,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/ivas-post-2022-high-july-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/nhs-10bn-ai-rollout-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.thekaashjournal.com/blog/uk-faster-payments-59-billion-transactions</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.thekaashjournal.com/blog/paymentology-175m-real-time-cards-2026</loc>
+    <loc>https://www.thekaashjournal.com/blog/bnpl-fca-regulation-july-2026</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

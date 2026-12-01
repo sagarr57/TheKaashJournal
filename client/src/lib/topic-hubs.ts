@@ -90,6 +90,8 @@ export const topicHubs: TopicHub[] = [
     label: "UK payments infrastructure",
     hub: "new-payments-architecture-uk",
     members: [
+      "psr-mastercard-visa-card-fees-reporting",
+      "ai-shopping-agents-christmas-uk-rights-risks",
       "new-payments-architecture-uk-guide-2026",
       "uk-faster-payments-59-billion-transactions",
       "real-time-payments-uk-small-business",
@@ -103,7 +105,12 @@ export const topicHubs: TopicHub[] = [
   {
     label: "Fraud and scams",
     hub: "ai-fraud-detection-uk-banks-explained-2026",
-    members: ["real-time-fraud-detection-uk-banking", "debt-advice-scams-red-flags-uk"],
+    members: [
+      "christmas-shopping-scams-ai-fake-shops-uk",
+      "ai-voice-cloning-deepfake-scams-how-to-spot",
+      "scam-adverts-online-safety-act-ofcom-rules",
+      "ai-investment-scams-fca-warning",
+      "app-scam-refunds-psr-data-consultation","real-time-fraud-detection-uk-banking", "debt-advice-scams-red-flags-uk"],
     resources: [{ name: "FCA ScamSmart", url: "https://www.fca.org.uk/scamsmart" }, { name: "Action Fraud", url: "https://www.actionfraud.police.uk/" }],
   },
   {
@@ -123,6 +130,7 @@ export const topicHubs: TopicHub[] = [
     label: "UK neobanks and fintech",
     hub: "uk-fintech-unicorns-2026-revolut-monzo-starling-wise",
     members: [
+      "revolut-115-billion-valuation",
       "neobanks-uk-2026-comparison",
       "monzo-172m-profit-case-study-2026",
       "starling-bank-217m-profit-2026",
@@ -137,6 +145,10 @@ export const topicHubs: TopicHub[] = [
     label: "AI in banking: case studies",
     hub: "jpmorgan-ai-banking-strategy-case-study",
     members: [
+      "lloyds-banking-group-ai-case-study",
+      "barclays-ai-case-study",
+      "commonwealth-bank-ai-case-study",
+      "capital-one-ai-case-study",
       "natwest-cora-ai-case-study",
       "hsbc-ai-anti-money-laundering-case-study",
       "stripe-radar-ai-fraud-case-study",
@@ -156,6 +168,9 @@ export const topicHubs: TopicHub[] = [
     label: "AI in the NHS",
     hub: "ai-nhs-uk-healthcare-transformation",
     members: [
+      "nice-ai-prostate-cancer-mri-draft-guidance",
+      "ai-healthcare-regulation-44-recommendations",
+      "ai-social-care-guidance-england",
       "nhs-10bn-ai-rollout-2026",
       "microsoft-copilot-nhs-500000-staff-2026",
       "ai-notetaking-nhs-ambient-voice-technology-2026",
@@ -171,6 +186,7 @@ export const topicHubs: TopicHub[] = [
     label: "AI and mental health",
     hub: "ai-therapy-apps-uk-2026-safe",
     members: [
+      "ai-mental-health-airlock-mhra-nice",
       "ai-mental-health-uk",
       "ai-mental-health-tools-nhs-2026-evidence",
       "ai-chatbot-therapy-uk-mental-health-2026",
