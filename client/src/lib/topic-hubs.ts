@@ -54,6 +54,11 @@ export const topicHubs: TopicHub[] = [
     label: "Debt payoff plans, budgeting and tools",
     hub: "top-5-ai-tools-debt-management-2026",
     members: [
+      "january-debt-hangover-plan-uk-2027",
+      "christmas-gifts-credit-card-bnpl-overdraft-uk",
+      "balance-transfer-card-clear-christmas-debt-uk",
+      "pay-off-holiday-debt-january-2027-us-plan",
+      "zero-percent-balance-transfer-cards-january-2027-us",
       "build-debt-payoff-plan-in-60-minutes",
       "automate-budget-ai-tutorial",
       "best-budgeting-savings-apps-uk-2026",
@@ -69,7 +74,7 @@ export const topicHubs: TopicHub[] = [
   {
     label: "Buy Now Pay Later in the UK",
     hub: "buy-now-pay-later-bnpl-uk-guide-2026",
-    members: ["bnpl-fca-regulation-july-2026", "bnpl-regulation-uk-2026", "bnpl-uk-debt-crisis-ai-fintech-regulation-2026"],
+    members: ["buy-now-pay-later-christmas-2026-us-rules", "bnpl-fca-regulation-july-2026", "bnpl-regulation-uk-2026", "bnpl-uk-debt-crisis-ai-fintech-regulation-2026"],
     resources: [{ name: "FCA: Buy Now Pay Later", url: "https://www.fca.org.uk/consumers/buy-now-pay-later" }, MONEYHELPER, STEPCHANGE],
   },
   {
@@ -107,11 +112,27 @@ export const topicHubs: TopicHub[] = [
     hub: "ai-fraud-detection-uk-banks-explained-2026",
     members: [
       "christmas-shopping-scams-ai-fake-shops-uk",
+      "loan-sharks-christmas-uk-warning-signs-help",
+      "gift-card-rules-us-expiry-fees-scams",
       "ai-voice-cloning-deepfake-scams-how-to-spot",
       "scam-adverts-online-safety-act-ofcom-rules",
       "ai-investment-scams-fca-warning",
       "app-scam-refunds-psr-data-consultation","real-time-fraud-detection-uk-banking", "debt-advice-scams-red-flags-uk"],
     resources: [{ name: "FCA ScamSmart", url: "https://www.fca.org.uk/scamsmart" }, { name: "Action Fraud", url: "https://www.actionfraud.police.uk/" }],
+  },
+  {
+    label: "Christmas shopping: returns, refunds and sales",
+    hub: "christmas-gift-returns-deadlines-rights-uk-us",
+    members: [
+      "boxing-day-january-sales-fake-discounts-uk-us",
+      "faulty-gift-refund-section-75-chargeback-uk-us",
+      "gift-cards-vouchers-expiry-retailer-bust-uk",
+    ],
+    resources: [
+      { name: "Citizens Advice: consumer rights", url: "https://www.citizensadvice.org.uk/consumer/" },
+      { name: "Financial Ombudsman Service", url: "https://www.financial-ombudsman.org.uk/" },
+      { name: "FTC consumer advice (US)", url: "https://consumer.ftc.gov/" },
+    ],
   },
   {
     label: "Robo-advisors and AI investing",
@@ -142,9 +163,13 @@ export const topicHubs: TopicHub[] = [
     resources: [FCA_REGISTER, FSCS],
   },
   {
-    label: "AI in banking: case studies",
+    label: "AI case studies: banking and retail",
     hub: "jpmorgan-ai-banking-strategy-case-study",
     members: [
+      "shopify-bfcm-2026-ai-case-study",
+      "walmart-sparky-ai-holiday-case-study",
+      "klarna-holiday-2026-ai-shopping-case-study",
+      "amazon-alexa-for-shopping-ai-case-study",
       "lloyds-banking-group-ai-case-study",
       "barclays-ai-case-study",
       "commonwealth-bank-ai-case-study",
@@ -168,6 +193,7 @@ export const topicHubs: TopicHub[] = [
     label: "AI in the NHS",
     hub: "ai-nhs-uk-healthcare-transformation",
     members: [
+      "nhs-help-christmas-new-year-gp-closed-2026",
       "nice-ai-prostate-cancer-mri-draft-guidance",
       "ai-healthcare-regulation-44-recommendations",
       "ai-social-care-guidance-england",
@@ -186,6 +212,7 @@ export const topicHubs: TopicHub[] = [
     label: "AI and mental health",
     hub: "ai-therapy-apps-uk-2026-safe",
     members: [
+      "ai-chatbots-holiday-stress-mental-health-us-laws",
       "ai-mental-health-airlock-mhra-nice",
       "ai-mental-health-uk",
       "ai-mental-health-tools-nhs-2026-evidence",
@@ -200,6 +227,8 @@ export const topicHubs: TopicHub[] = [
     label: "Health apps and wearables",
     hub: "best-ai-health-apps-uk-2026",
     members: [
+      "dry-january-2027-drink-tracking-apps-evidence",
+      "new-year-fitness-apps-wearables-what-regulators-say-2027",
       "ai-symptom-checker-uk-safe",
       "wearable-health-technology-uk",
       "ai-wearables-predicting-illness-2026",
