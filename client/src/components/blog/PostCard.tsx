@@ -4,6 +4,7 @@ import { formatDate } from "@/lib/blog-utils";
 import { Clock, User } from "lucide-react";
 import { Image } from "@/components/ui/image";
 import { fetchPostBySlugWithContent } from "@/lib/blog-data";
+import { tagToSlug } from "@/lib/tag-slug";
 
 function prefetchPost(slug: string) {
   fetchPostBySlugWithContent(slug).catch(() => {});
@@ -67,7 +68,7 @@ export function PostCard({ post, className }: PostCardProps) {
           {post.tags.slice(0, 3).map((tag) => (
             <a
               key={tag}
-              href={`/tag/${tag.toLowerCase().replace(/\s+/g, "-")}`}
+              href={`/tag/${tagToSlug(tag)}`}
               rel="nofollow"
               className="text-[11px] bg-gray-50 hover:bg-gray-100 text-gray-500 hover:text-gray-700 px-2 py-0.5 rounded-full border border-gray-100 transition-colors"
               aria-label={`View articles tagged ${tag}`}

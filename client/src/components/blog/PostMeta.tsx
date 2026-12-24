@@ -3,6 +3,7 @@ import { getAuthorProfilePath } from "@/lib/authors";
 import { formatDate, getCategoryColor } from "@/lib/blog-utils";
 import { BlogPost } from "@/lib/types";
 import { Calendar, Clock, User } from "lucide-react";
+import { tagToSlug } from "@/lib/tag-slug";
 
 interface PostMetaProps {
   post: BlogPost;
@@ -69,7 +70,7 @@ export function PostMeta({ post }: PostMetaProps) {
           {post.tags.map((tag) => (
             <a
               key={tag}
-              href={`/tag/${tag.toLowerCase().replace(/\s+/g, "-")}`}
+              href={`/tag/${tagToSlug(tag)}`}
               rel="nofollow"
               className="inline-block text-xs text-gray-600 hover:text-gray-900 bg-gray-100 hover:bg-gray-200/80 px-2.5 py-1 rounded-md transition-colors"
             >

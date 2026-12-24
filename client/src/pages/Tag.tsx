@@ -9,6 +9,7 @@ import { useParams } from "wouter";
 import { SEO } from "@/components/SEO";
 import { usePostIndex } from "@/lib/post-cache";
 import { SITE_URL } from "@/lib/config";
+import { tagToSlug } from "@/lib/tag-slug";
 
 export default function Tag() {
   const params = useParams();
@@ -19,7 +20,7 @@ export default function Tag() {
   const allPosts = usePostIndex();
 
   // Convert slug to display name
-  const tagName = tagSlug
+  const slugTitle = tagSlug
     .split("-")
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
@@ -30,16 +31,19 @@ export default function Tag() {
     return Array.from(tags).sort();
   }, [allPosts]);
 
-  const tagExists = allTags.some((t) => t.toLowerCase() === tagSlug.toLowerCase());
+  const actualTag = useMemo(
+    () => allTags.find((t) => tagToSlug(t) === tagSlug.toLowerCase()),
+    [allTags, tagSlug]
+  );
+  const tagExists = Boolean(actualTag);
+  const tagName = actualTag ?? slugTitle;
 
   const filteredPosts = useMemo(() => {
-    if (!tagExists) return [];
-    const actualTag = allTags.find((t) => t.toLowerCase() === tagSlug.toLowerCase());
     if (!actualTag) return [];
     return [...allPosts]
-      .filter((post) => post.tags.includes(actualTag))
+      .filter((post) => post.tags.some((t) => tagToSlug(t) === tagToSlug(actualTag)))
       .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-  }, [tagSlug, tagExists, allTags, allPosts]);
+  }, [actualTag, allPosts]);
 
   const totalPages = Math.ceil(filteredPosts.length / postsPerPage);
   const startIndex = (currentPage - 1) * postsPerPage;
