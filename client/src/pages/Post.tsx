@@ -18,7 +18,7 @@ import { SocialShare } from "@/components/SocialShare";
 import { useEffect, useState } from "react";
 import { fetchPostBySlugWithContent } from "@/lib/blog-data";
 import { prerenderedPost } from "@/lib/prerendered";
-import { EzoicAd } from "@/components/EzoicAd";
+import { AdSlot } from "@/components/AdSlot";
 import { SITE_URL } from "@/lib/config";
 import { buildCanonicalUrl } from "@shared/site-url";
 
@@ -442,8 +442,8 @@ export default function Post() {
               {/* Table of Contents */}
               {content && <TableOfContents items={tocItems} />}
 
-              {/* Ezoic in-content ad */}
-              <EzoicAd className="my-5" />
+              {/* in-content ad */}
+              <AdSlot className="my-5" />
 
               {/* Content */}
               <div className="prose prose-sm md:prose-base max-w-none mb-8 md:mb-10">
@@ -598,8 +598,8 @@ export default function Post() {
               {/* Related Posts */}
               <RelatedPosts currentPost={postMeta as any} />
 
-              {/* Ezoic post-content ad */}
-              <EzoicAd className="my-6" />
+              {/* post-content ad */}
+              <AdSlot className="my-6" />
 
               <PostEditorialFooter post={postMeta} />
 
@@ -657,8 +657,8 @@ export default function Post() {
                 description={postMeta.excerpt}
               />
 
-              {/* Ezoic end-of-article ad */}
-              <EzoicAd className="mb-6" />
+              {/* end-of-article ad */}
+              <AdSlot className="mb-6" />
             </article>
 
             {/* Sidebar */}
