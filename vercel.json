@@ -56,11 +56,6 @@
       "source": "/:path+/",
       "destination": "/:path+",
       "permanent": true
-    },
-    {
-      "source": "/ads.txt",
-      "destination": "https://srv.adstxtmanager.com/19390/thekaashjournal.com",
-      "permanent": true
     }
   ],
   "rewrites": [
